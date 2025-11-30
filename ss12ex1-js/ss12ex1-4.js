@@ -1,0 +1,5 @@
+let a = Number(prompt('nhap so thu 1'))
+let b = Number(prompt('nhap so thu 2 '))
+let c = Number(prompt(' nhap so thu 3 '))
+let max= Math.max(a,b,c)
+alert(`so lon nhat trong ${a},${b},${c} la ${max}`)
